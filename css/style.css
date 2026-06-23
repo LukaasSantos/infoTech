@@ -1,0 +1,82 @@
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap');
+
+:root {
+  --graphite-darker: #0d0e11;
+  --graphite-dark: #121318;
+  --graphite-card: #1c1d24;
+  --graphite-light: #2c2e3a;
+  --cobalt-primary: #1e40af; /* Tailwind blue-800 */
+  --cobalt-accent: #3b82f6; /* Tailwind blue-500 */
+  --cobalt-glow: rgba(59, 130, 246, 0.15);
+  --green-grid-bg: #091a10;
+  --green-grid-line: rgba(16, 185, 129, 0.15);
+}
+
+body {
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  background-color: var(--graphite-darker);
+  color: #f3f4f6;
+  overflow-x: hidden;
+}
+
+/* Green Grid Pattern style for Catalog */
+.green-grid-placeholder {
+  background-color: var(--green-grid-bg);
+  background-image: 
+    linear-gradient(to right, var(--green-grid-line) 1px, transparent 1px),
+    linear-gradient(to bottom, var(--green-grid-line) 1px, transparent 1px);
+  background-size: 20px 20px;
+  position: relative;
+  overflow: hidden;
+}
+
+.green-grid-placeholder::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: radial-gradient(circle at center, transparent 30%, var(--green-grid-bg) 95%);
+  pointer-events: none;
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: var(--graphite-darker);
+}
+::-webkit-scrollbar-thumb {
+  background: var(--graphite-light);
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: var(--cobalt-accent);
+}
+
+/* Glassmorphism Classes */
+.glass-nav {
+  background: rgba(18, 19, 24, 0.75);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.glass-card {
+  background: rgba(28, 29, 36, 0.7);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+  border: 1px solid rgba(255, 255, 255, 0.03);
+}
+
+.glass-card:hover {
+  border-color: rgba(59, 130, 246, 0.25);
+  box-shadow: 0 10px 30px -10px rgba(30, 64, 175, 0.2);
+}
+
+/* Text glow */
+.text-glow {
+  text-shadow: 0 0 15px rgba(59, 130, 246, 0.4);
+}

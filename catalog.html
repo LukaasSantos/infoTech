@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="pt-BR" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  
+  <!-- SEO Primary Tags -->
+  <title>Catálogo de Acessórios & Componentes | infoTech</title>
+  <meta name="description" content="Navegue pelo nosso catálogo de acessórios homologados para celulares e computadores. Cabos, carregadores GaN, cases reforçadas e peças para upgrade.">
+  <meta name="keywords" content="capinhas de celular, carregador rápido, cabo lightning, ssd nvme, hub usb c, acessórios pc, infoTech catálogo">
+  <link rel="canonical" href="https://infotech.example.com/catalog.html">
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://infotech.example.com/catalog.html">
+  <meta property="og:title" content="Catálogo de Acessórios & Componentes | infoTech">
+  <meta property="og:description" content="Adquira carregadores rápidos, cabos reforçados, cases militares e peças de hardware de alta qualidade.">
+  <meta property="og:image" content="https://infotech.example.com/assets/og-image-catalog.jpg">
+
+  <!-- Tailwind CSS & AOS & Custom CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            graphite: {
+              950: '#0d0e11',
+              900: '#121318',
+              800: '#1c1d24',
+              700: '#2c2e3a',
+            },
+            cobalt: {
+              500: '#3b82f6',
+              800: '#1e40af',
+              900: '#1e3a8a',
+            }
+          }
+        }
+      }
+    }
+  </script>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.css" />
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="bg-graphite-950 text-gray-100 selection:bg-blue-600 selection:text-white">
+
+  <!-- Header Section -->
+  <header class="fixed top-0 left-0 w-full z-50 glass-nav">
+    <div class="max-w-7xl mx-auto px-6 h-20 flex items-center justify-between">
+      <a href="index.html" class="flex items-center space-x-3 group">
+        <div class="w-10 h-10 rounded-xl bg-gradient-to-tr from-cobalt-800 to-blue-500 flex items-center justify-center shadow-lg shadow-blue-500/20 group-hover:scale-105 transition-transform duration-300">
+          <svg class="w-5 h-5 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M13 10V3L4 14h7v7l9-11h-7z"></path>
+          </svg>
+        </div>
+        <span class="text-2xl font-black tracking-tight text-white group-hover:text-blue-400 transition-colors duration-300">info<span class="text-blue-500">Tech</span></span>
+      </a>
+
+      <!-- Desktop Nav -->
+      <nav class="hidden md:flex items-center space-x-8">
+        <a href="index.html#assistencia" class="text-sm font-medium text-gray-300 hover:text-white transition-colors duration-200">Assistência</a>
+        <a href="index.html#diferenciais" class="text-sm font-medium text-gray-300 hover:text-white transition-colors duration-200">Diferenciais</a>
+        <a href="catalog.html" class="text-sm font-bold text-blue-400 transition-colors duration-200 flex items-center gap-1.5">
+          Catálogo
+          <span class="bg-blue-500/10 text-blue-400 text-[10px] font-bold px-2 py-0.5 rounded-full border border-blue-500/20">Loja</span>
+        </a>
+        <a href="index.html#depoimentos" class="text-sm font-medium text-gray-300 hover:text-white transition-colors duration-200">Depoimentos</a>
+      </nav>
+
+      <!-- Contact Button -->
+      <div class="hidden md:flex items-center">
+        <a href="https://wa.me/5511999999999" target="_blank" class="bg-gradient-to-r from-blue-700 to-blue-600 hover:from-blue-600 hover:to-blue-500 text-white text-sm font-semibold px-6 py-2.5 rounded-xl shadow-lg shadow-blue-500/10 hover:shadow-blue-500/25 transition-all duration-300 flex items-center gap-2">
+          Falar com Técnico
+        </a>
+      </div>
+
+      <!-- Mobile Menu Button -->
+      <button id="mobile-menu-btn" class="md:hidden text-gray-400 hover:text-white focus:outline-none" aria-label="Abrir Menu">
+        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+          <path id="menu-icon" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path>
+        </svg>
+      </button>
+    </div>
+
+    <!-- Mobile Nav Dropdown -->
+    <div id="mobile-nav" class="hidden md:hidden glass-nav border-t border-gray-800 px-6 py-6 space-y-4">
+      <a href="index.html#assistencia" class="block text-gray-300 hover:text-white transition-colors duration-200">Assistência</a>
+      <a href="index.html#diferenciais" class="block text-gray-300 hover:text-white transition-colors duration-200">Diferenciais</a>
+      <a href="catalog.html" class="block text-blue-400 font-bold transition-colors duration-200">Catálogo</a>
+      <a href="index.html#depoimentos" class="block text-gray-300 hover:text-white transition-colors duration-200">Depoimentos</a>
+      <a href="https://wa.me/5511999999999" target="_blank" class="w-full text-center bg-blue-600 hover:bg-blue-700 text-white block py-3 rounded-xl font-bold transition-all duration-300">
+        WhatsApp
+      </a>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <main class="min-h-screen pt-32 pb-24">
+    <div class="max-w-7xl mx-auto px-6">
+      
+      <!-- Breadcrumbs for SEO -->
+      <nav class="flex text-xs text-gray-500 mb-6" aria-label="Breadcrumb">
+        <ol class="inline-flex items-center space-x-1 md:space-x-3">
+          <li class="inline-flex items-center">
+            <a href="index.html" class="hover:text-gray-300">Home</a>
+          </li>
+          <li aria-current="page">
+            <div class="flex items-center">
+              <svg class="w-3 h-3 mx-1 text-gray-600" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M7.293 14.707a1 1 0 010-1.414L10.586 10 7.293 6.707a1 1 0 011.414-1.414l4 4a1 1 0 010 1.414l-4 4a1 1 0 01-1.414 0z" clip-rule="evenodd"></path></svg>
+              <span class="text-gray-400">Catálogo</span>
+            </div>
+          </li>
+        </ol>
+      </nav>
+
+      <div class="mb-12 space-y-4">
+        <h1 class="text-3xl md:text-5xl font-extrabold text-white">Catálogo de Acessórios</h1>
+        <p class="text-gray-400 max-w-2xl text-sm leading-relaxed">
+          Explore nossa lista de acessórios e componentes homologados. Todos os produtos possuem garantia. Clique no carrinho de cada produto para solicitar disponibilidade via WhatsApp.
+        </p>
+      </div>
+
+      <!-- Filters & Search Toolbar -->
+      <div class="bg-graphite-900 border border-gray-800/80 rounded-2xl p-6 mb-10 gap-6 flex flex-col lg:flex-row lg:items-center lg:justify-between">
+        
+        <!-- Search Input -->
+        <div class="relative max-w-md w-full">
+          <span class="absolute inset-y-0 left-0 flex items-center pl-3 pointer-events-none">
+            <svg class="w-5 h-5 text-gray-500" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"></path>
+            </svg>
+          </span>
+          <input 
+            type="text" 
+            id="search-input" 
+            placeholder="Pesquisar acessório ou peça..." 
+            class="bg-graphite-950 border border-gray-800 text-sm text-gray-100 rounded-xl focus:ring-2 focus:ring-blue-500/50 focus:border-blue-500 block w-full pl-10 pr-4 py-3 placeholder-gray-500 transition-all focus:outline-none"
+          >
+        </div>
+
+        <!-- Horizontal Category Filters -->
+        <div class="flex items-center gap-2 overflow-x-auto pb-2 lg:pb-0 scrollbar-none">
+          <button data-category="todos" class="cat-filter text-xs font-semibold px-4 py-2.5 rounded-lg transition-all duration-300 bg-blue-600 text-white shrink-0">Todos</button>
+          <button data-category="Carregadores" class="cat-filter text-xs font-semibold px-4 py-2.5 rounded-lg transition-all duration-300 bg-gray-800/40 text-gray-400 hover:text-white shrink-0">Carregadores</button>
+          <button data-category="Cabos" class="cat-filter text-xs font-semibold px-4 py-2.5 rounded-lg transition-all duration-300 bg-gray-800/40 text-gray-400 hover:text-white shrink-0">Cabos</button>
+          <button data-category="Capinhas" class="cat-filter text-xs font-semibold px-4 py-2.5 rounded-lg transition-all duration-300 bg-gray-800/40 text-gray-400 hover:text-white shrink-0">Capinhas</button>
+          <button data-category="Armazenamento" class="cat-filter text-xs font-semibold px-4 py-2.5 rounded-lg transition-all duration-300 bg-gray-800/40 text-gray-400 hover:text-white shrink-0">Armazenamento</button>
+          <button data-category="Acessórios de PC" class="cat-filter text-xs font-semibold px-4 py-2.5 rounded-lg transition-all duration-300 bg-gray-800/40 text-gray-400 hover:text-white shrink-0">Acessórios PC</button>
+        </div>
+      </div>
+
+      <!-- Products Grid -->
+      <div id="catalog-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8">
+        <!-- Filled dynamically by cms.js -->
+        <div class="col-span-full text-center py-20 text-gray-500">
+          <div class="w-10 h-10 border-4 border-blue-500/20 border-t-blue-500 rounded-full animate-spin mx-auto mb-4"></div>
+          Carregando catálogo de produtos...
+        </div>
+      </div>
+
+    </div>
+  </main>
+
+  <!-- Quote Modal Dialog -->
+  <div id="quote-modal" class="fixed inset-0 z-50 hidden bg-graphite-950/80 backdrop-blur-sm items-center justify-center p-4">
+    <div class="bg-graphite-900 border border-gray-800 rounded-2xl max-w-md w-full overflow-hidden shadow-2xl relative" data-aos="zoom-in" data-aos-duration="250">
+      
+      <!-- Modal Header -->
+      <div class="px-6 py-4 border-b border-gray-800/60 flex items-center justify-between">
+        <h3 class="font-bold text-white text-lg">Solicitar Cotação</h3>
+        <button onclick="closeQuoteModal()" class="text-gray-500 hover:text-white transition-colors focus:outline-none">
+          <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"></path>
+          </svg>
+        </button>
+      </div>
+      
+      <!-- Modal Body -->
+      <div class="p-6 space-y-4">
+        <div>
+          <span class="text-xs text-blue-400 uppercase tracking-wider font-semibold block">Produto Selecionado</span>
+          <h4 id="modal-product-title" class="text-xl font-extrabold text-white mt-1"></h4>
+        </div>
+
+        <div class="flex items-center justify-between bg-graphite-950 p-4 rounded-xl border border-gray-800">
+          <span class="text-sm text-gray-400">Valor de tabela</span>
+          <span id="modal-product-price" class="text-xl font-black text-white text-glow"></span>
+        </div>
+
+        <div>
+          <span class="text-xs text-gray-500 block mb-1">Especificações Técnicas</span>
+          <p id="modal-product-specs" class="text-xs text-gray-400 leading-relaxed bg-graphite-950/50 p-3 rounded-lg border border-gray-800/40"></p>
+        </div>
+      </div>
+
+      <!-- Modal Footer -->
+      <div class="px-6 py-4 border-t border-gray-800/60 bg-graphite-950/30 flex gap-3">
+        <button onclick="closeQuoteModal()" class="flex-1 bg-graphite-800 hover:bg-graphite-700 text-white text-sm font-bold py-3 rounded-xl transition-all duration-300">
+          Voltar
+        </button>
+        <a id="modal-whatsapp-btn" href="#" target="_blank" class="flex-1 text-center bg-gradient-to-r from-blue-700 to-blue-600 hover:from-blue-600 hover:to-blue-500 text-white text-sm font-bold py-3 rounded-xl shadow-lg transition-all duration-300 flex items-center justify-center gap-2">
+          Enviar no WhatsApp
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Footer Section -->
+  <footer class="bg-graphite-950 border-t border-gray-900 py-16">
+    <div class="max-w-7xl mx-auto px-6 grid grid-cols-1 md:grid-cols-4 gap-12 text-sm">
+      <div class="space-y-4">
+        <a href="index.html" class="flex items-center space-x-3">
+          <div class="w-8 h-8 rounded-lg bg-gradient-to-tr from-cobalt-800 to-blue-500 flex items-center justify-center">
+            <svg class="w-4 h-4 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M13 10V3L4 14h7v7l9-11h-7z"></path>
+            </svg>
+          </div>
+          <span class="text-xl font-black text-white">info<span class="text-blue-500">Tech</span></span>
+        </a>
+        <p class="text-gray-400 leading-relaxed">
+          Sua solução ideal para assistência técnica de celulares e notebooks e acessórios premium em São Paulo.
+        </p>
+      </div>
+
+      <div>
+        <h4 class="font-bold text-white mb-4">Serviços</h4>
+        <ul class="space-y-2.5 text-gray-400">
+          <li><a href="index.html#assistencia" class="hover:text-blue-400 transition-colors">Conserto de Celulares</a></li>
+          <li><a href="index.html#assistencia" class="hover:text-blue-400 transition-colors">Conserto de Notebooks</a></li>
+          <li><a href="index.html#assistencia" class="hover:text-blue-400 transition-colors">Soldagem de Placas</a></li>
+          <li><a href="index.html#assistencia" class="hover:text-blue-400 transition-colors">Limpeza Preventiva</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h4 class="font-bold text-white mb-4">Empresa</h4>
+        <ul class="space-y-2.5 text-gray-400">
+          <li><a href="catalog.html" class="hover:text-blue-400 transition-colors">Loja / Catálogo</a></li>
+          <li><a href="index.html#diferenciais" class="hover:text-blue-400 transition-colors">Nossos Diferenciais</a></li>
+          <li><a href="index.html#depoimentos" class="hover:text-blue-400 transition-colors">Depoimentos</a></li>
+          <li><a href="https://wa.me/5511999999999" class="hover:text-blue-400 transition-colors">Suporte</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h4 class="font-bold text-white mb-4">Contato</h4>
+        <ul class="space-y-2.5 text-gray-400">
+          <li class="flex items-center gap-2">
+            <svg class="w-4 h-4 text-blue-500" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"></path><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"></path></svg>
+            Av. Paulista, 1000 - São Paulo, SP
+          </li>
+          <li class="flex items-center gap-2">
+            <svg class="w-4 h-4 text-blue-500" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.94.725l.548 2.2a1 1 0 01-.321.988l-1.305.98a10.582 10.582 0 004.872 4.872l.98-1.305a1 1 0 01.988-.321l2.2.548a1 1 0 01.725.94V19a2 2 0 11-2 2h-1C9.716 21 3 14.284 3 6V5z"></path></svg>
+            (11) 99999-9999
+          </li>
+          <li class="flex items-center gap-2">
+            <svg class="w-4 h-4 text-blue-500" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"></path></svg>
+            contato@infotech.example.com
+          </li>
+        </ul>
+      </div>
+    </div>
+    
+    <div class="max-w-7xl mx-auto px-6 mt-12 pt-8 border-t border-gray-900 flex flex-col md:flex-row items-center justify-between text-xs text-gray-500 gap-4">
+      <p>&copy; 2026 infoTech. Todos os direitos reservados. Desenvolvido para portfólio.</p>
+      <div class="flex space-x-6">
+        <a href="#" class="hover:text-white transition-colors">Termos de Uso</a>
+        <a href="#" class="hover:text-white transition-colors">Políticas de Privacidade</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- AOS and Navigation Script -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.js"></script>
+  <script>
+    // Mobile Menu Toggle
+    const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+    const mobileNav = document.getElementById('mobile-nav');
+    const menuIcon = document.getElementById('menu-icon');
+
+    mobileMenuBtn.addEventListener('click', () => {
+      mobileNav.classList.toggle('hidden');
+      if (mobileNav.classList.contains('hidden')) {
+        menuIcon.setAttribute('d', 'M4 6h16M4 12h16M4 18h16');
+      } else {
+        menuIcon.setAttribute('d', 'M6 18L18 6M6 6l12 12');
+      }
+    });
+  </script>
+  <script src="js/cms.js"></script>
+</body>
+</html>

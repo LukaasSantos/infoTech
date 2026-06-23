@@ -1,0 +1,668 @@
+<!DOCTYPE html>
+<html lang="pt-BR" class="scroll-smooth">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- SEO Primary Tags -->
+  <title>infoTech | Assistência Técnica & Acessórios de Celulares e Computadores</title>
+  <meta name="description"
+    content="Assistência técnica especializada para celulares, notebooks e computadores. Troca de telas, baterias e reparos de placa. Conheça nossa loja de acessórios premium.">
+  <meta name="keywords"
+    content="assistência técnica, consertar celular, conserto de notebook, acessórios para celular, carregador rápido, conserto de placa, infoTech">
+  <meta name="author" content="infoTech">
+  <link rel="canonical" href="https://infotech.example.com/">
+
+  <!-- Open Graph / Facebook -->
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://infotech.example.com/">
+  <meta property="og:title" content="infoTech | Assistência Técnica & Acessórios Premium">
+  <meta property="og:description"
+    content="Especialistas em reparos rápidos e venda de acessórios premium para smartphones e computadores. Confiança e qualidade.">
+  <meta property="og:image" content="https://infotech.example.com/assets/og-image.jpg">
+
+  <!-- Twitter -->
+  <meta property="twitter:card" content="summary_large_image">
+  <meta property="twitter:url" content="https://infotech.example.com/">
+  <meta property="twitter:title" content="infoTech | Assistência Técnica & Acessórios Premium">
+  <meta property="twitter:description"
+    content="Especialistas em reparos rápidos e venda de acessórios premium para smartphones e computadores. Confiança e qualidade.">
+
+  <!-- Tailwind CSS & AOS & Custom CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            graphite: {
+              950: '#0d0e11',
+              900: '#121318',
+              800: '#1c1d24',
+              700: '#2c2e3a',
+            },
+            cobalt: {
+              500: '#3b82f6',
+              800: '#1e40af',
+              900: '#1e3a8a',
+            }
+          }
+        }
+      }
+    }
+  </script>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.css" />
+  <link rel="stylesheet" href="css/style.css">
+
+  <!-- JSON-LD Structured Data Schema for Local Business -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "LocalBusiness",
+    "name": "infoTech",
+    "image": "https://infotech.example.com/assets/logo.png",
+    "url": "https://infotech.example.com/",
+    "telephone": "+55-11-99999-9999",
+    "priceRange": "$$",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Av. Paulista, 1000",
+      "addressLocality": "São Paulo",
+      "addressRegion": "SP",
+      "postalCode": "01310-100",
+      "addressCountry": "BR"
+    },
+    "openingHoursSpecification": [
+      {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": [
+          "Monday",
+          "Tuesday",
+          "Wednesday",
+          "Thursday",
+          "Friday"
+        ],
+        "opens": "09:00",
+        "closes": "18:00"
+      },
+      {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": "Saturday",
+        "opens": "09:00",
+        "closes": "13:00"
+      }
+    ]
+  }
+  </script>
+</head>
+
+<body class="bg-graphite-950 text-gray-100 selection:bg-blue-600 selection:text-white">
+
+  <!-- Header Section -->
+  <header class="fixed top-0 left-0 w-full z-50 glass-nav">
+    <div class="max-w-7xl mx-auto px-6 h-20 flex items-center justify-between">
+      <a href="index.html" class="flex items-center space-x-3 group">
+        <div
+          class="w-10 h-10 rounded-xl bg-gradient-to-tr from-cobalt-800 to-blue-500 flex items-center justify-center shadow-lg shadow-blue-500/20 group-hover:scale-105 transition-transform duration-300">
+          <svg class="w-5 h-5 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M13 10V3L4 14h7v7l9-11h-7z">
+            </path>
+          </svg>
+        </div>
+        <span
+          class="text-2xl font-black tracking-tight text-white group-hover:text-blue-400 transition-colors duration-300">info<span
+            class="text-blue-500">Tech</span></span>
+      </a>
+
+      <!-- Desktop Nav -->
+      <nav class="hidden md:flex items-center space-x-8">
+        <a href="#assistencia"
+          class="text-sm font-medium text-gray-300 hover:text-white transition-colors duration-200">Assistência</a>
+        <a href="#diferenciais"
+          class="text-sm font-medium text-gray-300 hover:text-white transition-colors duration-200">Diferenciais</a>
+        <a href="catalog.html"
+          class="text-sm font-medium text-gray-300 hover:text-white transition-colors duration-200 flex items-center gap-1.5">
+          Catálogo
+          <span
+            class="bg-blue-500/10 text-blue-400 text-[10px] font-bold px-2 py-0.5 rounded-full border border-blue-500/20">Loja</span>
+        </a>
+        <a href="#depoimentos"
+          class="text-sm font-medium text-gray-300 hover:text-white transition-colors duration-200">Depoimentos</a>
+      </nav>
+
+      <!-- Contact Button -->
+      <div class="hidden md:flex items-center">
+        <a href="https://wa.me/5511999999999" target="_blank"
+          class="bg-gradient-to-r from-blue-700 to-blue-600 hover:from-blue-600 hover:to-blue-500 text-white text-sm font-semibold px-6 py-2.5 rounded-xl shadow-lg shadow-blue-500/10 hover:shadow-blue-500/25 transition-all duration-300 flex items-center gap-2">
+          <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24">
+            <path
+              d="M12.012 2c-5.506 0-9.989 4.478-9.99 9.984a9.96 9.96 0 001.333 4.993L2 22l5.19-1.362a9.929 9.929 0 004.82 1.232h.008c5.505 0 9.99-4.476 9.99-9.984C22 6.478 17.517 2 12.012 2zm6.09 14.24c-.25.706-1.46 1.282-2.02 1.36-.49.068-1.12.124-3.26-.76-2.73-1.13-4.49-3.92-4.63-4.11-.13-.18-1.09-1.45-1.09-2.76 0-1.31.69-1.96.94-2.22.25-.26.55-.32.73-.32h.53c.17 0 .4.06.62.58.22.54.76 1.85.83 1.99.07.15.12.32.02.52-.1.2-.15.32-.3.49-.15.17-.32.39-.46.52-.16.15-.33.32-.14.65.19.32.84 1.39 1.8 2.25.96.86 1.77 1.13 2.02 1.26.25.13.39.11.53-.06.15-.17.62-.73.79-.98.17-.25.34-.21.58-.12.24.09 1.51.72 1.77.85.26.13.43.2.5.31.06.12.06.69-.19 1.4z" />
+          </svg>
+          Falar Conosco
+        </a>
+      </div>
+
+      <!-- Mobile Menu Button -->
+      <button id="mobile-menu-btn" class="md:hidden text-gray-400 hover:text-white focus:outline-none"
+        aria-label="Abrir Menu">
+        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+          <path id="menu-icon" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+            d="M4 6h16M4 12h16M4 18h16"></path>
+        </svg>
+      </button>
+    </div>
+
+    <!-- Mobile Nav Dropdown -->
+    <div id="mobile-nav" class="hidden md:hidden glass-nav border-t border-gray-800 px-6 py-6 space-y-4">
+      <a href="#assistencia" class="block text-gray-300 hover:text-white transition-colors duration-200">Assistência</a>
+      <a href="#diferenciais"
+        class="block text-gray-300 hover:text-white transition-colors duration-200">Diferenciais</a>
+      <a href="catalog.html" class="block text-gray-300 hover:text-white transition-colors duration-200">Catálogo /
+        Loja</a>
+      <a href="#depoimentos" class="block text-gray-300 hover:text-white transition-colors duration-200">Depoimentos</a>
+      <a href="https://wa.me/5511999999999" target="_blank"
+        class="w-full text-center bg-blue-600 hover:bg-blue-700 text-white block py-3 rounded-xl font-bold transition-all duration-300">
+        Falar no WhatsApp
+      </a>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="relative min-h-screen pt-32 pb-20 flex items-center justify-center overflow-hidden">
+    <!-- Tech Radial Glow & Background Grid -->
+    <div class="absolute inset-0 z-0 bg-[radial-gradient(circle_at_bottom_left,rgba(30,64,175,0.12),transparent_40%)]">
+    </div>
+    <div class="absolute top-20 right-0 w-96 h-96 bg-blue-500/10 rounded-full blur-3xl z-0 pointer-events-none"></div>
+
+    <div class="max-w-7xl mx-auto px-6 relative z-10 grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+      <div class="lg:col-span-7 space-y-8" data-aos="fade-right">
+        <div
+          class="inline-flex items-center space-x-2 bg-blue-500/10 border border-blue-500/25 px-4.5 py-1.5 rounded-full">
+          <span class="w-2 h-2 rounded-full bg-emerald-500 animate-pulse"></span>
+          <span class="text-xs font-bold text-blue-400 uppercase tracking-wider">Laboratório Avançado & Loja
+            Integrada</span>
+        </div>
+        <h1 class="text-5xl lg:text-7xl font-extrabold tracking-tight text-white leading-tight">
+          Alta performance para seus <span
+            class="text-transparent bg-clip-text bg-gradient-to-r from-blue-400 via-blue-500 to-indigo-500">dispositivos</span>.
+        </h1>
+        <p class="text-lg text-gray-400 max-w-xl leading-relaxed">
+          Especialistas em consertos rápidos e precisos para celulares e computadores. Acessórios homologados de alta
+          qualidade e atendimento transparente com garantia inclusa.
+        </p>
+        <div class="flex flex-col sm:flex-row items-stretch sm:items-center gap-4 pt-4">
+          <a href="#assistencia"
+            class="bg-gradient-to-r from-blue-700 to-blue-600 hover:from-blue-600 hover:to-blue-500 text-white font-bold px-8 py-4 rounded-xl text-center shadow-xl shadow-blue-500/20 hover:-translate-y-0.5 transition-all duration-300">
+            Solicitar Orçamento
+          </a>
+          <a href="catalog.html"
+            class="bg-graphite-800 border border-gray-800 hover:border-blue-500/30 hover:bg-graphite-700 text-white font-bold px-8 py-4 rounded-xl text-center transition-all duration-300 flex items-center justify-center gap-2">
+            Ver Catálogo de Acessórios
+            <svg class="w-4 h-4 text-blue-500" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"></path>
+            </svg>
+          </a>
+        </div>
+      </div>
+
+      <div class="lg:col-span-5 relative" data-aos="fade-left">
+        <!-- Floating Tech Mockup Visual -->
+        <div
+          class="relative w-full aspect-square max-w-[450px] mx-auto bg-gradient-to-br from-graphite-800 to-graphite-900 border border-gray-800/80 rounded-3xl p-6 shadow-2xl relative overflow-hidden">
+          <div
+            class="absolute inset-0 bg-[linear-gradient(rgba(16,185,129,0.03)_1px,transparent_1px)] bg-[size:16px_16px] pointer-events-none">
+          </div>
+
+          <div class="flex items-center justify-between pb-4 border-b border-gray-800">
+            <div class="flex space-x-2">
+              <div class="w-3 h-3 rounded-full bg-red-500/80"></div>
+              <div class="w-3 h-3 rounded-full bg-yellow-500/80"></div>
+              <div class="w-3 h-3 rounded-full bg-green-500/80"></div>
+            </div>
+            <span class="text-xs text-gray-500">laboratorio_diagnostico.sys</span>
+          </div>
+
+          <div class="pt-6 space-y-6">
+            <div class="bg-graphite-950/60 p-4 rounded-xl border border-gray-800/50">
+              <div class="flex justify-between items-center mb-2">
+                <span class="text-xs font-semibold text-blue-400">Celulares & Tablets</span>
+                <span class="text-[10px] text-emerald-400 px-2 py-0.5 bg-emerald-500/10 rounded">Online</span>
+              </div>
+              <p class="text-sm font-bold text-white">Consertos Rápidos (Telas/Bateria)</p>
+              <div class="w-full bg-gray-800 h-1.5 rounded-full mt-3 overflow-hidden">
+                <div class="bg-blue-500 h-full rounded-full w-4/5 animate-pulse"></div>
+              </div>
+            </div>
+
+            <div class="bg-graphite-950/60 p-4 rounded-xl border border-gray-800/50">
+              <div class="flex justify-between items-center mb-2">
+                <span class="text-xs font-semibold text-blue-400">Computadores & Servidores</span>
+                <span class="text-[10px] text-emerald-400 px-2 py-0.5 bg-emerald-500/10 rounded">Online</span>
+              </div>
+              <p class="text-sm font-bold text-white">Upgrade de SSD & Reparo de Placas</p>
+              <div class="w-full bg-gray-800 h-1.5 rounded-full mt-3 overflow-hidden">
+                <div class="bg-blue-500 h-full rounded-full w-11/12"></div>
+              </div>
+            </div>
+
+            <div class="border-t border-gray-800/60 pt-4 flex justify-between text-xs text-gray-500">
+              <span>Peças em Estoque: 98%</span>
+              <span>Laboratório Certificado</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Services (Assistance) Section -->
+  <section id="assistencia" class="py-24 bg-graphite-900/40 relative">
+    <div class="max-w-7xl mx-auto px-6">
+      <div class="text-center max-w-3xl mx-auto mb-16 space-y-4">
+        <h2 class="text-xs font-bold text-blue-500 uppercase tracking-widest">Nossas Especialidades</h2>
+        <p class="text-3xl lg:text-4xl font-extrabold text-white">
+          Serviços de Assistência Técnica Profissional
+        </p>
+        <p class="text-gray-400">
+          Garantimos máxima qualidade e agilidade nos diagnósticos. Veja o que podemos fazer pelo seu dispositivo.
+        </p>
+      </div>
+
+      <!-- WordPress Mock Loader Integration Showcase -->
+      <div id="cms-loader" class="flex flex-col items-center justify-center py-12 space-y-4">
+        <div class="w-10 h-10 border-4 border-blue-500/20 border-t-blue-500 rounded-full animate-spin"></div>
+        <span class="text-xs text-gray-500 font-mono">Conectando ao WordPress REST API...</span>
+      </div>
+
+      <!-- Dynamically filled by cms.js -->
+      <div id="services-container" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8"></div>
+    </div>
+  </section>
+
+  <!-- Difference (Diferenciais) Section -->
+  <section id="diferenciais" class="py-24 relative overflow-hidden">
+    <div class="max-w-7xl mx-auto px-6 grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
+      <div class="space-y-8" data-aos="fade-right">
+        <h2 class="text-xs font-bold text-blue-500 uppercase tracking-widest">Por Que a infoTech?</h2>
+        <p class="text-3xl lg:text-4xl font-extrabold text-white">
+          A confiança que seu dispositivo merece.
+        </p>
+        <p class="text-gray-400 leading-relaxed">
+          Compreendemos que seu smartphone ou computador é ferramenta de trabalho e comunicação vital. Tratamos cada
+          aparelho com rigor científico e transparência.
+        </p>
+
+        <div class="space-y-6">
+          <div class="flex items-start space-x-4">
+            <div
+              class="flex-shrink-0 w-10 h-10 rounded-xl bg-blue-900/30 border border-blue-500/20 flex items-center justify-center">
+              <svg class="w-5 h-5 text-blue-400" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5"
+                  d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z">
+                </path>
+              </svg>
+            </div>
+            <div>
+              <h3 class="text-lg font-bold text-white">Garantia Sem Enrolação</h3>
+              <p class="text-sm text-gray-400">Todos os reparos possuem garantia integral de 90 dias com certificado
+                impresso ou digital.</p>
+            </div>
+          </div>
+
+          <div class="flex items-start space-x-4">
+            <div
+              class="flex-shrink-0 w-10 h-10 rounded-xl bg-blue-900/30 border border-blue-500/20 flex items-center justify-center">
+              <svg class="w-5 h-5 text-blue-400" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5"
+                  d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"></path>
+              </svg>
+            </div>
+            <div>
+              <h3 class="text-lg font-bold text-white">Agilidade Extrema</h3>
+              <p class="text-sm text-gray-400">Sabemos a falta que faz um celular. A maioria dos reparos de displays e
+                baterias são executados no mesmo dia.</p>
+            </div>
+          </div>
+
+          <div class="flex items-start space-x-4">
+            <div
+              class="flex-shrink-0 w-10 h-10 rounded-xl bg-blue-900/30 border border-blue-500/20 flex items-center justify-center">
+              <svg class="w-5 h-5 text-blue-400" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5"
+                  d="M9.663 17h4.673M12 3v1m6.364.364l-.707.707M21 12h-1M4 12H3m3.343-5.657l-.707-.707m2.828 9.9a5 5 0 117.072 0l-.548.547A3.374 3.374 0 0014 18.469V19a2 2 0 11-4 0v-.531c0-.895-.356-1.754-.988-2.386l-.548-.547z">
+                </path>
+              </svg>
+            </div>
+            <div>
+              <h3 class="text-lg font-bold text-white">Técnicos Credenciados</h3>
+              <p class="text-sm text-gray-400">Nossa equipe é formada por engenheiros e técnicos com vasta experiência e
+                certificações nacionais.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="relative" data-aos="fade-left">
+        <!-- Floating Visual Graphic showing dynamic parts details -->
+        <div class="glass-card p-8 rounded-2xl border border-gray-800 space-y-6 relative overflow-hidden">
+          <div class="absolute -right-16 -bottom-16 w-48 h-48 bg-blue-600/10 rounded-full blur-2xl"></div>
+
+          <h3 class="text-xl font-bold text-white flex items-center gap-2">
+            <span class="w-2.5 h-2.5 rounded-full bg-emerald-500"></span>
+            Qualidade Assegurada
+          </h3>
+          <div class="grid grid-cols-2 gap-4">
+            <div class="p-4 bg-graphite-950/60 rounded-xl border border-gray-800/40">
+              <span class="text-2xl font-black text-blue-400">100%</span>
+              <p class="text-xs text-gray-400 mt-1">Peças rastreadas com selo de autenticidade.</p>
+            </div>
+            <div class="p-4 bg-graphite-950/60 rounded-xl border border-gray-800/40">
+              <span class="text-2xl font-black text-blue-400">5mil+</span>
+              <p class="text-xs text-gray-400 mt-1">Aparelhos consertados com sucesso.</p>
+            </div>
+          </div>
+
+          <blockquote class="border-l-2 border-blue-500 pl-4 py-1.5 text-sm italic text-gray-400">
+            "Priorizamos a clareza e a transparência em cada orçamento técnico."
+          </blockquote>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Headless WordPress Mockup Section -->
+  <!-- <section class="py-20 bg-gradient-to-b from-graphite-950 to-graphite-900 border-t border-gray-950/80">
+    <div class="max-w-7xl mx-auto px-6">
+      <div class="glass-card p-8 md:p-12 rounded-3xl border border-gray-800 relative overflow-hidden">
+        <div class="absolute right-0 top-0 w-80 h-80 bg-blue-500/5 rounded-full blur-3xl pointer-events-none"></div>
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+          <div class="lg:col-span-7 space-y-4">
+            <span class="text-xs font-bold text-blue-500 uppercase tracking-widest font-mono">WordPress Headless Integration ready</span>
+            <h3 class="text-2xl md:text-3xl font-extrabold text-white">Arquitetura Moderna via REST API</h3>
+            <p class="text-gray-400 text-sm leading-relaxed max-w-xl">
+              Este site está estruturado para consumir conteúdos diretamente de um painel administrativo WordPress (via endpoints WP-JSON). Gerencie produtos do catálogo e serviços de forma independente, enquanto a landing page carrega de forma ultra-rápida.
+            </p>
+          </div>
+          <div class="lg:col-span-5 flex flex-col items-start lg:items-end">
+            <a href="wp-data.json" target="_blank" class="w-full lg:w-auto text-center bg-gray-900 border border-gray-800 hover:border-blue-500/30 text-white font-mono text-xs px-6 py-3 rounded-xl transition-all duration-300 flex items-center justify-center gap-2">
+              <svg class="w-4 h-4 text-blue-400" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 20l4-16m4 4l4 4-4 4M6 16l-4-4 4-4"></path>
+              </svg>
+              Ver JSON de Mockup
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section> -->
+
+  <!-- Testimonials Section -->
+  <section id="depoimentos" class="py-24">
+    <div class="max-w-7xl mx-auto px-6">
+      <div class="text-center max-w-3xl mx-auto mb-16 space-y-4">
+        <h2 class="text-xs font-bold text-blue-500 uppercase tracking-widest">Avaliações</h2>
+        <p class="text-3xl lg:text-4xl font-extrabold text-white">Quem Compara, Aprova</p>
+        <p class="text-gray-400">Veja o feedback honesto de alguns de nossos milhares de clientes satisfeitos.</p>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+        <div class="glass-card p-8 rounded-2xl border border-gray-800" data-aos="fade-up">
+          <div class="flex items-center space-x-1 mb-4 text-yellow-500">
+            <!-- 5 Stars -->
+            <svg class="w-5 h-5 fill-current" viewBox="0 0 20 20">
+              <path
+                d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z" />
+            </svg>
+            <svg class="w-5 h-5 fill-current" viewBox="0 0 20 20">
+              <path
+                d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z" />
+            </svg>
+            <svg class="w-5 h-5 fill-current" viewBox="0 0 20 20">
+              <path
+                d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z" />
+            </svg>
+            <svg class="w-5 h-5 fill-current" viewBox="0 0 20 20">
+              <path
+                d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z" />
+            </svg>
+            <svg class="w-5 h-5 fill-current" viewBox="0 0 20 20">
+              <path
+                d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z" />
+            </svg>
+          </div>
+          <p class="text-gray-300 text-sm italic mb-6">
+            "Levei meu notebook que não ligava e outras assistências disseram que não tinha conserto. Os técnicos da
+            infoTech diagnosticaram e soldaram a placa no mesmo dia. Incrível!"
+          </p>
+          <div class="flex items-center gap-3">
+            <div
+              class="w-10 h-10 rounded-full bg-blue-800 flex items-center justify-center font-bold text-white text-xs">
+              RF
+            </div>
+            <div>
+              <span class="text-sm font-bold text-white block">Rodrigo F.</span>
+              <span class="text-xs text-gray-500">Reparo de Notebook</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="glass-card p-8 rounded-2xl border border-gray-800" data-aos="fade-up" data-aos-delay="100">
+          <div class="flex items-center space-x-1 mb-4 text-yellow-500">
+            <!-- 5 Stars -->
+            <svg class="w-5 h-5 fill-current" viewBox="0 0 20 20">
+              <path
+                d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z" />
+            </svg>
+            <svg class="w-5 h-5 fill-current" viewBox="0 0 20 20">
+              <path
+                d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z" />
+            </svg>
+            <svg class="w-5 h-5 fill-current" viewBox="0 0 20 20">
+              <path
+                d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z" />
+            </svg>
+            <svg class="w-5 h-5 fill-current" viewBox="0 0 20 20">
+              <path
+                d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z" />
+            </svg>
+            <svg class="w-5 h-5 fill-current" viewBox="0 0 20 20">
+              <path
+                d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z" />
+            </svg>
+          </div>
+          <p class="text-gray-300 text-sm italic mb-6">
+            "Excelente atendimento. Comprei o carregador GaN 65W e uma capinha. Carrega meu celular e notebook ao mesmo
+            tempo com muita velocidade. Recomendo demais!"
+          </p>
+          <div class="flex items-center gap-3">
+            <div
+              class="w-10 h-10 rounded-full bg-blue-800 flex items-center justify-center font-bold text-white text-xs">
+              MA
+            </div>
+            <div>
+              <span class="text-sm font-bold text-white block">Maria A.</span>
+              <span class="text-xs text-gray-500">Compra de Acessórios</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="glass-card p-8 rounded-2xl border border-gray-800" data-aos="fade-up" data-aos-delay="200">
+          <div class="flex items-center space-x-1 mb-4 text-yellow-500">
+            <!-- 5 Stars -->
+            <svg class="w-5 h-5 fill-current" viewBox="0 0 20 20">
+              <path
+                d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z" />
+            </svg>
+            <svg class="w-5 h-5 fill-current" viewBox="0 0 20 20">
+              <path
+                d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z" />
+            </svg>
+            <svg class="w-5 h-5 fill-current" viewBox="0 0 20 20">
+              <path
+                d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z" />
+            </svg>
+            <svg class="w-5 h-5 fill-current" viewBox="0 0 20 20">
+              <path
+                d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z" />
+            </svg>
+            <svg class="w-5 h-5 fill-current" viewBox="0 0 20 20">
+              <path
+                d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z" />
+            </svg>
+          </div>
+          <p class="text-gray-300 text-sm italic mb-6">
+            "A troca de tela do meu celular ficou perfeita, com cores vivas e o FaceID funcionando perfeitamente.
+            Serviço muito rápido e preço justo."
+          </p>
+          <div class="flex items-center gap-3">
+            <div
+              class="w-10 h-10 rounded-full bg-blue-800 flex items-center justify-center font-bold text-white text-xs">
+              JL
+            </div>
+            <div>
+              <span class="text-sm font-bold text-white block">Juliana L.</span>
+              <span class="text-xs text-gray-500">Troca de Tela Celular</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA Section -->
+  <section class="py-20 relative">
+    <div class="max-w-7xl mx-auto px-6">
+      <div
+        class="bg-gradient-to-tr from-cobalt-900 to-blue-800 rounded-3xl p-8 md:p-16 text-center space-y-6 shadow-2xl relative overflow-hidden">
+        <div class="absolute -left-20 -top-20 w-80 h-80 bg-blue-500/20 rounded-full blur-3xl"></div>
+        <h2 class="text-3xl md:text-5xl font-black text-white tracking-tight">Precisa de consertar seu aparelho hoje?
+        </h2>
+        <p class="text-blue-100 max-w-xl mx-auto text-sm md:text-base leading-relaxed">
+          Entre em contato conosco agora mesmo via WhatsApp. Nossos atendentes darão um pré-diagnóstico do seu problema.
+        </p>
+        <div class="pt-4">
+          <a href="https://wa.me/5511999999999" target="_blank"
+            class="inline-flex items-center gap-3 bg-white text-blue-900 font-extrabold px-8 py-4 rounded-xl shadow-lg hover:bg-gray-100 hover:shadow-xl transition-all duration-300 transform hover:-translate-y-0.5">
+            Fale Com Nosso Técnico
+            <svg class="w-5 h-5 text-emerald-500" fill="currentColor" viewBox="0 0 24 24">
+              <path
+                d="M12.012 2c-5.506 0-9.989 4.478-9.99 9.984a9.96 9.96 0 001.333 4.993L2 22l5.19-1.362a9.929 9.929 0 004.82 1.232h.008c5.505 0 9.99-4.476 9.99-9.984C22 6.478 17.517 2 12.012 2zm6.09 14.24c-.25.706-1.46 1.282-2.02 1.36-.49.068-1.12.124-3.26-.76-2.73-1.13-4.49-3.92-4.63-4.11-.13-.18-1.09-1.45-1.09-2.76 0-1.31.69-1.96.94-2.22.25-.26.55-.32.73-.32h.53c.17 0 .4.06.62.58.22.54.76 1.85.83 1.99.07.15.12.32.02.52-.1.2-.15.32-.3.49-.15.17-.32.39-.46.52-.16.15-.33.32-.14.65.19.32.84 1.39 1.8 2.25.96.86 1.77 1.13 2.02 1.26.25.13.39.11.53-.06.15-.17.62-.73.79-.98.17-.25.34-.21.58-.12.24.09 1.51.72 1.77.85.26.13.43.2.5.31.06.12.06.69-.19 1.4z" />
+            </svg>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer Section -->
+  <footer class="bg-graphite-950 border-t border-gray-900 py-16">
+    <div class="max-w-7xl mx-auto px-6 grid grid-cols-1 md:grid-cols-4 gap-12 text-sm">
+      <div class="space-y-4">
+        <a href="index.html" class="flex items-center space-x-3">
+          <div
+            class="w-8 h-8 rounded-lg bg-gradient-to-tr from-cobalt-800 to-blue-500 flex items-center justify-center">
+            <svg class="w-4 h-4 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M13 10V3L4 14h7v7l9-11h-7z">
+              </path>
+            </svg>
+          </div>
+          <span class="text-xl font-black text-white">info<span class="text-blue-500">Tech</span></span>
+        </a>
+        <p class="text-gray-400 leading-relaxed">
+          Sua solução ideal para assistência técnica de celulares e notebooks e acessórios premium em São Paulo.
+        </p>
+      </div>
+
+      <div>
+        <h4 class="font-bold text-white mb-4">Serviços</h4>
+        <ul class="space-y-2.5 text-gray-400">
+          <li><a href="#assistencia" class="hover:text-blue-400 transition-colors">Conserto de Celulares</a></li>
+          <li><a href="#assistencia" class="hover:text-blue-400 transition-colors">Conserto de Notebooks</a></li>
+          <li><a href="#assistencia" class="hover:text-blue-400 transition-colors">Soldagem de Placas</a></li>
+          <li><a href="#assistencia" class="hover:text-blue-400 transition-colors">Limpeza Preventiva</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h4 class="font-bold text-white mb-4">Empresa</h4>
+        <ul class="space-y-2.5 text-gray-400">
+          <li><a href="catalog.html" class="hover:text-blue-400 transition-colors">Loja / Catálogo</a></li>
+          <li><a href="#diferenciais" class="hover:text-blue-400 transition-colors">Nossos Diferenciais</a></li>
+          <li><a href="#depoimentos" class="hover:text-blue-400 transition-colors">Depoimentos</a></li>
+          <li><a href="https://wa.me/5511999999999" class="hover:text-blue-400 transition-colors">Suporte</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h4 class="font-bold text-white mb-4">Contato</h4>
+        <ul class="space-y-2.5 text-gray-400">
+          <li class="flex items-center gap-2">
+            <svg class="w-4 h-4 text-blue-500" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"></path>
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"></path>
+            </svg>
+            Av. Paulista, 1000 - São Paulo, SP
+          </li>
+          <li class="flex items-center gap-2">
+            <svg class="w-4 h-4 text-blue-500" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                d="M3 5a2 2 0 012-2h3.28a1 1 0 01.94.725l.548 2.2a1 1 0 01-.321.988l-1.305.98a10.582 10.582 0 004.872 4.872l.98-1.305a1 1 0 01.988-.321l2.2.548a1 1 0 01.725.94V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z">
+              </path>
+            </svg>
+            (11) 99999-9999
+          </li>
+          <li class="flex items-center gap-2">
+            <svg class="w-4 h-4 text-blue-500" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z">
+              </path>
+            </svg>
+            contato@infotech.example.com
+          </li>
+        </ul>
+      </div>
+    </div>
+
+    <div
+      class="max-w-7xl mx-auto px-6 mt-12 pt-8 border-t border-gray-900 flex flex-col md:flex-row items-center justify-between text-xs text-gray-500 gap-4">
+      <p>&copy; 2026 infoTech. Todos os direitos reservados. Desenvolvido para portfólio.</p>
+      <div class="flex space-x-6">
+        <a href="#" class="hover:text-white transition-colors">Termos de Uso</a>
+        <a href="#" class="hover:text-white transition-colors">Políticas de Privacidade</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- AOS and Navigation Script -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.js"></script>
+  <script>
+    // Mobile Menu Toggle
+    const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+    const mobileNav = document.getElementById('mobile-nav');
+    const menuIcon = document.getElementById('menu-icon');
+
+    mobileMenuBtn.addEventListener('click', () => {
+      mobileNav.classList.toggle('hidden');
+      if (mobileNav.classList.contains('hidden')) {
+        menuIcon.setAttribute('d', 'M4 6h16M4 12h16M4 18h16');
+      } else {
+        menuIcon.setAttribute('d', 'M6 18L18 6M6 6l12 12');
+      }
+    });
+
+    // Close menu when clicking nav links
+    const navLinks = mobileNav.querySelectorAll('a');
+    navLinks.forEach(link => {
+      link.addEventListener('click', () => {
+        mobileNav.classList.add('hidden');
+        menuIcon.setAttribute('d', 'M4 6h16M4 12h16M4 18h16');
+      });
+    });
+  </script>
+  <script src="js/cms.js"></script>
+</body>
+
+</html>

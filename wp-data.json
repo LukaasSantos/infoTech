@@ -1,0 +1,139 @@
+{
+  "services": [
+    {
+      "id": 1,
+      "title": {
+        "rendered": "Reparo de Placas e Micro-soldagem"
+      },
+      "acf": {
+        "icon": "cpu",
+        "description": "Reparos avançados em placas-mãe de computadores e placas de smartphones de todas as marcas com maquinário de ponta.",
+        "highlights": ["Garantia de 90 dias", "Componentes originais", "Diagnóstico preciso"]
+      }
+    },
+    {
+      "id": 2,
+      "title": {
+        "rendered": "Troca de Telas e Display"
+      },
+      "acf": {
+        "icon": "device-mobile",
+        "description": "Substituição rápida de displays quebrados, com calibração de cor e toque mantendo as especificações originais.",
+        "highlights": ["Feito em até 1 hora", "Telas Premium & Originais", "Película de brinde"]
+      }
+    },
+    {
+      "id": 3,
+      "title": {
+        "rendered": "Substituição de Baterias"
+      },
+      "acf": {
+        "icon": "lightning-bolt",
+        "description": "Instalação de baterias novas homologadas com exibição de saúde nas configurações do aparelho celular ou notebook.",
+        "highlights": ["Selos de segurança", "Descarte ecológico", "Alta durabilidade"]
+      }
+    },
+    {
+      "id": 4,
+      "title": {
+        "rendered": "Manutenção Preventiva de PCs"
+      },
+      "acf": {
+        "icon": "desktop-computer",
+        "description": "Limpeza completa interna, troca de pasta térmica de alta condutividade e otimização do sistema para ganho de performance.",
+        "highlights": ["Pasta térmica premium", "Redução de ruído", "Ganho de até 20% em FPS"]
+      }
+    },
+    {
+      "id": 5,
+      "title": {
+        "rendered": "Recuperação de Dados & Software"
+      },
+      "acf": {
+        "icon": "database",
+        "description": "Recuperação profissional de arquivos deletados ou de dispositivos danificados, remoção de vírus e reinstalações de sistemas.",
+        "highlights": ["Máxima privacidade", "Sucesso de até 95%", "Suporte a HDs, SSDs e Celulares"]
+      }
+    }
+  ],
+  "products": [
+    {
+      "id": 101,
+      "title": {
+        "rendered": "Carregador Ultra Rápido GaN 65W Duo"
+      },
+      "acf": {
+        "price": "189.90",
+        "category": "Carregadores",
+        "badge": "Mais Vendido",
+        "description": "Carregador com tecnologia GaN contendo duas saídas (USB-C + USB-A). Perfeito para notebooks e celulares.",
+        "specs": "65W de potência, Proteção contra sobretensão, Bivolt"
+      }
+    },
+    {
+      "id": 102,
+      "title": {
+        "rendered": "Cabo USB-C para Lightning Reforçado 1.5m"
+      },
+      "acf": {
+        "price": "79.90",
+        "category": "Cabos",
+        "badge": "Premium",
+        "description": "Cabo revestido em nylon trançado ultra resistente com certificação MFi para carregamento rápido.",
+        "specs": "Nylon trançado, Suporta Power Delivery, 1.5 metros"
+      }
+    },
+    {
+      "id": 103,
+      "title": {
+        "rendered": "Case Protetora ImpactShield Pro - iPhone 15"
+      },
+      "acf": {
+        "price": "119.90",
+        "category": "Capinhas",
+        "badge": "Lançamento",
+        "description": "Proteção militar contra quedas de até 3 metros com traseira fosca anti-marcas de dedos.",
+        "specs": "Bordas elevadas, Compatível com MagSafe, Policarbonato reforçado"
+      }
+    },
+    {
+      "id": 104,
+      "title": {
+        "rendered": "SSD M.2 NVMe PCIe 4.0 1TB HighSpeed"
+      },
+      "acf": {
+        "price": "499.00",
+        "category": "Armazenamento",
+        "badge": "Performance",
+        "description": "Upgrade de alta velocidade para computadores e notebooks. Taxas de leitura de até 7000MB/s.",
+        "specs": "PCIe 4.0, Leitura: 7000MB/s, Gravação: 6000MB/s"
+      }
+    },
+    {
+      "id": 105,
+      "title": {
+        "rendered": "Hub USB-C 8 em 1 de Alumínio"
+      },
+      "acf": {
+        "price": "249.90",
+        "category": "Acessórios de PC",
+        "badge": "Versátil",
+        "description": "Expansor multifuncional contendo portas HDMI 4K, slots SD/TF, USB 3.0 e fornecimento de energia PD.",
+        "specs": "Chassi em alumínio anodizado, HDMI 4K@30Hz, USB-C PD 100W"
+      }
+    },
+    {
+      "id": 106,
+      "title": {
+        "rendered": "Fone de Ouvido Bluetooth SoundPro True Wireless"
+      },
+      "acf": {
+        "price": "329.90",
+        "category": "Áudio",
+        "badge": "Novo",
+        "description": "Fones sem fio com cancelamento ativo de ruído (ANC), baixa latência e até 28 horas de reprodução total.",
+        "specs": "Bluetooth 5.3, Proteção IPX5, Touch Control integrado"
+      }
+    }
+  ]
+}
